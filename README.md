@@ -3,13 +3,13 @@
 # 📖 شرح رسالة ابن أبي زيد القيرواني في فقه الإمام مالك
 
 ![Publisher](https://img.shields.io/badge/إصدار-دار_العلم_الدعوية-0969da?style=for-the-badge)
-![Format](https://img.shields.io/badge/الصيغ_المتاحة-PDF_%7C_DOCX-2ea44f?style=for-the-badge)
+![Format](https://img.shields.io/badge/الصيغ_المتاحة-PDF_%7C_DOCX_%7C_Audio-2ea44f?style=for-the-badge)
 ![Typography](https://img.shields.io/badge/الخط_والطباعة-Amiri_A4-1f6feb?style=for-the-badge)
 ![Parts](https://img.shields.io/badge/عدد_الأجزاء-47_جزءاً-8250df?style=for-the-badge)
 ![License](https://img.shields.io/badge/الرخصة-CC_BY--NC--SA_4.0-orange?style=for-the-badge)
 
 > **«بسم الله الرحمن الرحيم»**  
-> نسخة رقمية منسقة ومقسمة ومفهرسة حسب تسلسل الدروس، من إعداد ونشر **مؤسسة وقناة دار العلم الدعوية**؛ مُعدّة للقراءة المريحة على الشاشات، والطباعة الورقية المباشرة، والبحث النصي لطلبة العلم والباحثين.
+> نسخة رقمية منسقة ومقسمة ومفهرسة حسب تسلسل الدروس، من إعداد ونشر **مؤسسة وقناة دار العلم الدعوية**؛ مُعدّة للقراءة المريحة على الشاشات، والطباعة الورقية المباشرة، والبحث النصي، ومربوطة بالمادة الصوتية الأصلية لفضيلة الشيخ الشارح.
 
 ---
 
@@ -20,6 +20,7 @@
 | **عنوان المتن** | رسالة ابن أبي زيد القيرواني في فقه الإمام مالك رحمه الله |
 | **مؤلف المتن** | الإمام أبو محمد عبد الله بن أبي زيد القيرواني المالكي (ت 386هـ) |
 | **الشارح** | فضيلة الشيخ **د. عرفات بن حسن بن صالح المحمدي** حفظه الله |
+| **المادة الصوتية الأصلية** | [🎧 الاستماع والتحميل عبر أرشيف الإنترنت (Archive.org)](https://archive.org/details/arafatbinhassan-RIsalah_Ibn_Abi_Zayd_Alqayrawaniy) • [▶️ قائمة التشغيل الكاملة على يوتيوب](https://youtube.com/playlist?list=PLD3E4RMe5ISrxBMIKqEGn9RHsl8lkpYna&si=rR3ayIv2KFuP1EKT) |
 | **جهة التفريغ والإعداد والنشر** | **مؤسسة وقناة دار العلم الدعوية** (`@invitation_edu`) — مؤسسة رقمية تُعنى بنشر العلم الشرعي وفق الكتاب والسنة بفهم السلف الصالح |
 | **قنواتنا ومنصاتنا الرسمية** | [تيليجرام (@invitation_edu)](https://t.me/invitation_edu) • [يوتيوب (@invitation_edu)](https://www.youtube.com/@invitation_edu) • [جميع المنصات (Linktree)](https://linktr.ee/daral3elm1) |
 | **مواصفات الطباعة** | مقاس **A4** قياسي • هوامش **1.27 سم** • خط **Amiri** بحجم **12pt** • تساوي نهايات الأسطر وفواصل مستقلة لكل درس |
